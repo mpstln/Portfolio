@@ -291,11 +291,22 @@ a {
 .status-box {
     width: 100%;
     padding: 8px 12px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
     color: var(--gray);
     font-size: 14px;
+}
+.status-text::after {
+    content: "";
+    display: inline-block;
+    margin-left: 2px;
+    width: 1.2ch;
+    height: 16px;
+    background: var(--gray);
+    vertical-align: text-bottom;
+    animation: blink-hard 1.3s step-end infinite;
+}
+@keyframes blink-hard {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
 }
 
 .status-square {
