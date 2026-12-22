@@ -821,6 +821,12 @@ textarea:-webkit-autofill {
     transform: translateY(0);
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
 @media (max-width: 1120px) {
     .social-sidebar {
         display: none;

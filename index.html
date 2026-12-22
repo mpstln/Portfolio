@@ -1,85 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="page_title">Портфолио — PHP-разработчик</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
     <!-- Боковая панель соцсетей -->
     <aside class="social-sidebar">
-        <div class="social-line"></div>
-        <a href="https://github.com/mpstln" target="_blank" title="GitHub">
-            <img src="assets/img/github.svg" alt="GitHub" width="22" height="22">
-        </a>
-        <a href="https://t.me/mpstln" target="_blank" title="Telegram">
-            <img src="assets/img/telegram.svg" alt="Telegram" width="22" height="22">
-        </a>
-        <a href="mailto:vans281122@gmail.com" title="Email">
-            <img src="assets/img/email.svg" alt="Email" width="22" height="22">
-        </a>
+      <div class="social-line"></div>
+      <a href="https://github.com/mpstln" target="_blank" title="GitHub">
+        <img src="assets/img/github.svg" alt="GitHub" width="22" height="22" />
+      </a>
+      <a href="https://t.me/mpstln" target="_blank" title="Telegram">
+        <img
+          src="assets/img/telegram.svg"
+          alt="Telegram"
+          width="22"
+          height="22"
+        />
+      </a>
+      <a href="mailto:vans281122@gmail.com" title="Email">
+        <img src="assets/img/email.svg" alt="Email" width="22" height="22" />
+      </a>
     </aside>
 
     <!-- Шапка -->
     <header class="header">
-        <div class="container header-inner">
-            <a href="#home" class="logo">
-                <span class="accent">&lt;/&gt;</span> mpstln
-            </a>
+      <div class="container header-inner">
+        <a href="#home" class="logo">
+          <span class="accent">&lt;/&gt;</span> mpstln
+        </a>
 
-            <nav class="nav" id="nav-menu">
-                <a href="#home" class="active"><span class="accent">#</span><span data-i18n="nav_home">главная</span></a>
-                <a href="#about"><span class="accent">#</span><span data-i18n="nav_about">обо-мне</span></a>
-                <a href="#skills"><span class="accent">#</span><span data-i18n="nav_skills">навыки</span></a>
-                <a href="#projects"><span class="accent">#</span><span data-i18n="nav_projects">проекты</span></a>
-                <a href="#contacts"><span class="accent">#</span><span data-i18n="nav_contacts">контакты</span></a>
+        <nav class="nav" id="nav-menu">
+          <a href="#home" class="active"
+            ><span class="accent">#</span
+            ><span data-i18n="nav_home">главная</span></a
+          >
+          <a href="#about"
+            ><span class="accent">#</span
+            ><span data-i18n="nav_about">обо-мне</span></a
+          >
+          <a href="#skills"
+            ><span class="accent">#</span
+            ><span data-i18n="nav_skills">навыки</span></a
+          >
+          <a href="#projects"
+            ><span class="accent">#</span
+            ><span data-i18n="nav_projects">проекты</span></a
+          >
+          <a href="#contacts"
+            ><span class="accent">#</span
+            ><span data-i18n="nav_contacts">контакты</span></a
+          >
 
-                <div class="lang-switcher" id="lang-switcher">
-                    <button type="button" class="lang-btn" id="lang-btn">
-                        <span id="current-lang">RU</span>
-                        <svg class="lang-arrow" width="10" height="5" viewBox="0 0 10 5" fill="none" xmlns="http://w3.org">
-                            <path d="M0 0L5 5L10 0" stroke="currentColor" stroke-width="1.5"/>
-                        </svg>
-                    </button>
-                    <ul class="lang-dropdown" id="lang-dropdown">
-                        <li data-lang="ru">RU</li>
-                        <li data-lang="en">EN</li>
-                    </ul>
-                </div>
-            </nav>
-
-            <button class="burger-btn" id="burger-btn" aria-label="Меню">
-                <span></span>
-                <span></span>
+          <div class="lang-switcher" id="lang-switcher">
+            <button type="button" class="lang-btn" id="lang-btn">
+              <span id="current-lang">RU</span>
+              <svg
+                class="lang-arrow"
+                width="10"
+                height="5"
+                viewBox="0 0 10 5"
+                fill="none"
+                xmlns="http://w3.org"
+              >
+                <path
+                  d="M0 0L5 5L10 0"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+              </svg>
             </button>
-        </div>
+            <ul class="lang-dropdown" id="lang-dropdown">
+              <li data-lang="ru">RU</li>
+              <li data-lang="en">EN</li>
+            </ul>
+          </div>
+        </nav>
+
+        <button class="burger-btn" id="burger-btn" aria-label="Меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </header>
 
     <main class="container">
-        <!-- Главный экран (Hero) -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <h1 class="hero-title" data-i18n="hero_title">
-                    Привет, я Иван — <span class="accent">Backend</span> и <span class="accent">PHP-разработчик</span>
-                </h1>
-                <p class="hero-subtitle" data-i18n="hero_subtitle">
-                    Разрабатываю веб-приложения, проектирую базы данных и создаю сайты на PHP и 1С-Битрикс.
-                </p>
-                <a href="#" data-open-contact class="btn" data-i18n="hero_btn">Написать мне !!!</a>
-            </div>
+      <!-- Главный экран (Hero) -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title" data-i18n="hero_title">
+            Привет, я Иван — <span class="accent">Backend</span> и
+            <span class="accent">PHP-разработчик</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Разрабатываю веб-приложения, проектирую базы данных и создаю сайты
+            на PHP и 1С-Битрикс.
+          </p>
+          <a href="#" data-open-contact class="btn" data-i18n="hero_btn"
+            >Написать мне !!!</a
+          >
+        </div>
 
-            <div class="hero-media">
-                 <div class="code-card">
-                    <div class="code-header">
-                        <span class="code-filename">developer.php</span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-                    </div>
-                    <pre class="code-body"><code><span class="accent">&lt;?php</span>
+        <div class="hero-media">
+          <div class="code-card">
+            <div class="code-header">
+              <span class="code-filename">developer.php</span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <pre class="code-body"><code><span class="accent">&lt;?php</span>
 
 <span class="c-gray">$developer</span> = [
     <span class="c-green">'name'</span>     =&gt; <span class="c-green" data-i18n="code_name">'Иван'</span>,
@@ -89,248 +123,467 @@
 ];
 
 <span class="accent">?&gt;</span></code></pre>
+          </div>
+          <div class="status-box">
+            <span>C:\></span
+            ><span class="status-text" data-i18n="status_text"
+              >Открыт к проектам и предложениям</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Обо мне -->
+      <section id="about" class="section">
+        <div class="section-header">
+          <h2>
+            <span class="accent">#</span
+            ><span data-i18n="about_title">обо-мне</span>
+          </h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-text">
+            <p data-i18n="about_p1">
+              Я начинающий веб-разработчик с упором на серверную разработку на
+              PHP и работу с реляционными базами данных.
+            </p>
+            <p data-i18n="about_p2">
+              Мне нравится проектировать чистую архитектуру приложений с нуля:
+              от структуры баз данных до отзывчивого интерфейса.
+            </p>
+            <p data-i18n="about_p3">
+              Постоянно изучаю новые инструменты, практикуюсь в создании
+              веб-приложений и слежу за тенденциями в кибербезопасности.
+            </p>
+          </div>
+
+          <div class="about-decor">
+            <div class="about-box-outer"></div>
+            <div class="about-box-inner"></div>
+            <img src="assets/img/dots.svg" alt="" class="dots about-dots-1" />
+            <img src="assets/img/dots.svg" alt="" class="dots about-dots-2" />
+          </div>
+        </div>
+
+        <!-- Образование -->
+        <div class="education-block">
+          <h3 class="subsection-title">
+            <span class="accent">&gt;</span>
+            <span data-i18n="edu_title">образование</span>
+          </h3>
+
+          <div class="education-grid">
+            <div class="edu-card">
+              <div class="edu-badge" data-i18n="edu_badge">Высшее</div>
+              <div class="edu-body">
+                <div class="edu-header">
+                  <span class="edu-place" data-i18n="edu_place"
+                    >УО Гродненский государственный университет имени Янки
+                    Купалы</span
+                  >
+                  <span class="edu-year">2020 — 2024</span>
                 </div>
-                <div class="status-box">
-                    <span>C:\></span><span class="status-text" data-i18n="status_text">Открыт к проектам и предложениям</span>
+                <div class="edu-degree" data-i18n="edu_degree">
+                  Компьютерная безопасность (математические методы и программные
+                  системы)
                 </div>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- Обо мне -->
-        <section id="about" class="section">
-            <div class="section-header">
-                <h2><span class="accent">#</span><span data-i18n="about_title">обо-мне</span></h2>
-                <div class="section-line"></div>
-            </div>
+      <!-- Навыки -->
+      <section id="skills" class="section">
+        <div class="section-header">
+          <h2>
+            <span class="accent">#</span
+            ><span data-i18n="skills_title">навыки</span>
+          </h2>
+          <div class="section-line"></div>
+        </div>
 
-            <div class="about-layout">
-                <div class="about-text">
-                    <p data-i18n="about_p1">Я начинающий веб-разработчик с упором на серверную разработку на PHP и работу с реляционными базами данных.</p>
-                    <p data-i18n="about_p2">Мне нравится проектировать чистую архитектуру приложений с нуля: от структуры баз данных до отзывчивого интерфейса.</p>
-                    <p data-i18n="about_p3">Постоянно изучаю новые инструменты, практикуюсь в создании веб-приложений и слежу за тенденциями в кибербезопасности.</p>
-                </div>
+        <div class="skills-layout">
+          <div class="skills-decor">
+            <img src="assets/img/dots.svg" alt="" class="dots-static" />
+            <div class="decor-square"></div>
+            <img
+              src="assets/img/dots.svg"
+              alt=""
+              class="dots-static dots-offset"
+            />
+          </div>
 
-                <div class="about-decor">
-                    <div class="about-box-outer"></div>
-                    <div class="about-box-inner"></div>
-                    <img src="assets/img/dots.svg" alt="" class="dots about-dots-1">
-                    <img src="assets/img/dots.svg" alt="" class="dots about-dots-2">
-                </div>
-            </div>
-
-            <!-- Образование -->
-            <div class="education-block">
-                <h3 class="subsection-title"><span class="accent">&gt;</span> <span data-i18n="edu_title">образование</span></h3>
-                
-                <div class="education-grid">
-
-                    <div class="edu-card">
-                        <div class="edu-badge" data-i18n="edu_badge">Высшее</div>
-                        <div class="edu-body">
-                            <div class="edu-header">
-                                <span class="edu-place" data-i18n="edu_place">УО Гродненский государственный университет имени Янки Купалы</span>
-                                <span class="edu-year">2020 — 2024</span>
-                            </div>
-                            <div class="edu-degree" data-i18n="edu_degree">Компьютерная безопасность (математические методы и программные системы)</div>
-                        </div>
-                    </div>
-
-                </div>
+          <div class="skills-grid">
+            <div class="skill-box">
+              <div class="skill-title" data-i18n="skill_langs">Языки</div>
+              <div class="skill-list">
+                PHP 8 &nbsp; JavaScript<br />Python &nbsp; SQL<br />HTML5 &nbsp;
+                CSS3
+              </div>
             </div>
 
-        </section>
-
-        <!-- Навыки -->
-        <section id="skills" class="section">
-            <div class="section-header">
-                <h2><span class="accent">#</span><span data-i18n="skills_title">навыки</span></h2>
-                <div class="section-line"></div>
+            <div class="skill-box">
+              <div class="skill-title" data-i18n="skill_backend">
+                Backend и Bitrix
+              </div>
+              <div class="skill-list">
+                1С-Битрикс (D7, API)<br />Laravel &nbsp; AJAX<br />JSON &nbsp;
+                SMTP
+              </div>
             </div>
 
-            <div class="skills-layout">
-                <div class="skills-decor">
-                    <img src="assets/img/dots.svg" alt="" class="dots-static">
-                    <div class="decor-square"></div>
-                    <img src="assets/img/dots.svg" alt="" class="dots-static dots-offset">
-                </div>
-
-                <div class="skills-grid">
-                    <div class="skill-box">
-                        <div class="skill-title" data-i18n="skill_langs">Языки</div>
-                        <div class="skill-list">PHP 8 &nbsp; JavaScript<br>Python &nbsp; SQL<br>HTML5 &nbsp; CSS3</div>
-                    </div>
-
-                    <div class="skill-box">
-                        <div class="skill-title" data-i18n="skill_backend">Backend и Bitrix</div>
-                        <div class="skill-list">1С-Битрикс (D7, API)<br>Laravel &nbsp; AJAX<br>JSON &nbsp; SMTP</div>
-                    </div>
-
-                    <div class="skill-box">
-                        <div class="skill-title" data-i18n="skill_db">Базы данных</div>
-                        <div class="skill-list" data-i18n="skill_db_list">MySQL &nbsp; MariaDB<br>SQLite &nbsp; PDO<br>Проектирование БД</div>
-                    </div>
-
-                    <div class="skill-box">
-                        <div class="skill-title" data-i18n="skill_tools">Инструменты и ОС</div>
-                        <div class="skill-list">Git &nbsp; GitHub &nbsp; Docker<br>Bash &nbsp; PowerShell<br>Ubuntu Server &nbsp; Windows Server</div>
-                    </div>
-
-                    <div class="skill-box">
-                        <div class="skill-title" data-i18n="skill_sec">Безопасность</div>
-                        <div class="skill-list">OWASP Top 10 &nbsp; Nmap<br>Wireshark &nbsp; CI/CD<br>Cisco Packet Tracer<br>SIEM</div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Проекты -->
-        <section id="projects" class="section">
-            <div class="section-header">
-                <h2><span class="accent">#</span><span data-i18n="projects_title">проекты</span></h2>
-                <div class="section-line"></div>
+            <div class="skill-box">
+              <div class="skill-title" data-i18n="skill_db">Базы данных</div>
+              <div class="skill-list" data-i18n="skill_db_list">
+                MySQL &nbsp; MariaDB<br />SQLite &nbsp; Redis<br />Проектирование
+                БД
+              </div>
             </div>
 
-            <div class="projects-grid">
-            
-                <!-- Проект 1: Notes PHP -->
-                <article class="project-card">
-                    <div class="project-preview">
-                        <div class="preview-placeholder">[ Notes PHP ]</div>
-                        <img src="assets/img/notes-preview.png" alt="Notes PHP">
-                    </div>
-                    <div class="project-stack">PHP 8.3 &nbsp; MySQL &nbsp; SMTP &nbsp; JS</div>
-                    <div class="project-body">
-                        <h3>Notes PHP</h3>
-                        <p data-i18n="proj1_desc">Одностраничный менеджер заметок в стиле терминала с регистрацией, активацией по email и защитой данных.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mpstln/NotesPHP" target="_blank" class="btn">GitHub &lt;~&gt;</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Проект 2 (шаблон под Битрикс / учебный проект) -->
-                <article class="project-card">
-                    <div class="project-preview">
-                        <div class="preview-placeholder">[ 1С-Битрикс Shop ]</div>
-                        <img src="assets/img/bitrix-preview.png" alt="1С-Битрикс Shop">
-                    </div>
-                    <div class="project-stack">PHP &nbsp; 1С-Битрикс &nbsp; AJAX &nbsp; MySQL &nbsp; Docker</div>
-                    <div class="project-body">
-                        <h3 data-i18n="proj2_title">Интернет-магазин (Bitrix)</h3>
-                        <p data-i18n="proj2_desc">Магазин на редакции «Малый бизнес» с AJAX-фильтрацией, корзиной, оформлением заказов, избранным, личным кабинетом со скидками и сборкой в Docker.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mpstln/BitrixTestRD" target="_blank" class="btn">GitHub &lt;~&gt;</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Проект 3 (шаблон под Битрикс / учебный проект) -->
-                <article class="project-card">
-                    <div class="project-preview">
-                        <div class="preview-placeholder" data-i18n="proj3_badge">[ Портфолио ]</div>
-                        <img src="assets/img/portfolio-preview.png" alt="Портфолио разработчика">
-                    </div>
-                    <div class="project-stack">HTML &nbsp; CSS &nbsp; JavaScript &nbsp;</div>
-                    <div class="project-body">
-                        <h3 data-i18n="proj3_title">Портфолио разработчика</h3>
-                        <p data-i18n="proj3_desc">Сайт одностраничник на котором вы сейчас находитесь.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mpstln/Portfolio" target="_blank" class="btn">GitHub &lt;~&gt;</a>
-                        </div>
-                    </div>
-                </article>
-
-
-                
-            </div>
-        </section>
-
-        <!-- Контакты -->
-        <section id="contacts" class="section">
-            <div class="section-header">
-                <h2><span class="accent">#</span><span data-i18n="contacts_title">контакты</span></h2>
-                <div class="section-line"></div>
+            <div class="skill-box">
+              <div class="skill-title" data-i18n="skill_tools">
+                Инструменты и ОС
+              </div>
+              <div class="skill-list">
+                Git &nbsp; GitHub &nbsp; Docker<br />Bash &nbsp; PowerShell<br />Ubuntu
+                Server &nbsp; Windows Server
+              </div>
             </div>
 
-            <div class="contacts-layout">
-                <p class="contacts-text" data-i18n="contacts_text">Я открыт к стажировкам и интересным задачам.<br><br>Если у вас есть предложение или вопрос — напишите мне в Telegram или на почту.</p>
-
-                <div class="contact-card">
-                    <div class="contact-card-title" data-i18n="contact_card_title">Написать мне</div>
-                    <a href="https://t.me/mpstln" target="_blank" class="contact-item">
-                        <img src="assets/img/telegram.svg" alt="Telegram" width="20" height="20">
-                        <span>@mpstln</span>
-                    </a>
-                    <a href="mailto:vans281122@gmail.com" class="contact-item">
-                        <img src="assets/img/email.svg" alt="Email" width="20" height="20">
-                        <span>vans281122@gmail.com</span>
-                    </a>
-                    <button type="button" data-open-contact class="btn" data-i18n="contact_open_btn">Открыть форму</button>
-                </div>
+            <div class="skill-box">
+              <div class="skill-title" data-i18n="skill_sec">Безопасность</div>
+              <div class="skill-list">
+                OWASP Top 10 &nbsp; Nmap<br />Wireshark &nbsp; CI/CD<br />Cisco
+                Packet Tracer<br />SIEM
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- Проекты -->
+      <section id="projects" class="section">
+        <div class="section-header">
+          <h2>
+            <span class="accent">#</span
+            ><span data-i18n="projects_title">проекты</span>
+          </h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Проект 1: Quick Links -->
+          <article class="project-card">
+            <div class="project-preview">
+              <div class="preview-placeholder">[ Quick Links ]</div>
+              <img src="assets/img/links-preview.png" alt="Quick Links" />
+            </div>
+            <div class="project-stack">
+              Laravel &nbsp; MySQL &nbsp; Redis &nbsp; Docker
+            </div>
+            <div class="project-body">
+              <h3>Quick Links</h3>
+              <p data-i18n="proj_links_desc">
+                Сервис сокращения ссылок с кодированием Base62, кэшированием
+                редиректов в Redis, генерацией SVG QR-кодов и аналитикой
+                переходов.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mpstln/LinksPHP"
+                  target="_blank"
+                  class="btn"
+                  >GitHub &lt;~&gt;</a
+                >
+                <a
+                  href="https://quick-links-944u.onrender.com/"
+                  target="_blank"
+                  class="btn btn-gray"
+                  >Live &lt;~&gt;</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Проект 2: Notes PHP -->
+          <article class="project-card">
+            <div class="project-preview">
+              <div class="preview-placeholder">[ Notes PHP ]</div>
+              <img src="assets/img/notes-preview.png" alt="Notes PHP" />
+            </div>
+            <div class="project-stack">
+              PHP 8.3 &nbsp; MySQL &nbsp; SMTP &nbsp; JS
+            </div>
+            <div class="project-body">
+              <h3>Notes PHP</h3>
+              <p data-i18n="proj1_desc">
+                Одностраничный менеджер заметок в стиле терминала с
+                регистрацией, активацией по email и защитой данных.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mpstln/NotesPHP"
+                  target="_blank"
+                  class="btn"
+                  >GitHub &lt;~&gt;</a
+                >
+                <a
+                  href="https://notes-php-9j07.onrender.com/"
+                  target="_blank"
+                  class="btn btn-gray"
+                  >Live &lt;~&gt;</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Проект 3 (шаблон под Битрикс / учебный проект) -->
+          <article class="project-card">
+            <div class="project-preview">
+              <div class="preview-placeholder">[ 1С-Битрикс Shop ]</div>
+              <img src="assets/img/bitrix-preview.png" alt="1С-Битрикс Shop" />
+            </div>
+            <div class="project-stack">
+              PHP &nbsp; 1С-Битрикс &nbsp; AJAX &nbsp; MySQL &nbsp; Docker
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="proj2_title">Интернет-магазин (Bitrix)</h3>
+              <p data-i18n="proj2_desc">
+                Магазин на редакции «Малый бизнес» с AJAX-фильтрацией, корзиной,
+                оформлением заказов, избранным, личным кабинетом со скидками и
+                сборкой в Docker.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mpstln/BitrixTestRD"
+                  target="_blank"
+                  class="btn"
+                  >GitHub &lt;~&gt;</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Проект 4 Портфолио -->
+          <article class="project-card">
+            <div class="project-preview">
+              <div class="preview-placeholder" data-i18n="proj3_badge">
+                [ Портфолио ]
+              </div>
+              <img
+                src="assets/img/portfolio-preview.png"
+                alt="Портфолио разработчика"
+              />
+            </div>
+            <div class="project-stack">
+              HTML &nbsp; CSS &nbsp; JavaScript &nbsp;
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="proj3_title">Портфолио разработчика</h3>
+              <p data-i18n="proj3_desc">
+                Сайт одностраничник на котором вы сейчас находитесь.
+              </p>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mpstln/Portfolio"
+                  target="_blank"
+                  class="btn"
+                  >GitHub &lt;~&gt;</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Контакты -->
+      <section id="contacts" class="section">
+        <div class="section-header">
+          <h2>
+            <span class="accent">#</span
+            ><span data-i18n="contacts_title">контакты</span>
+          </h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contacts-layout">
+          <p class="contacts-text" data-i18n="contacts_text">
+            Я открыт к стажировкам и интересным задачам.<br /><br />Если у вас
+            есть предложение или вопрос — напишите мне в Telegram или на почту.
+          </p>
+
+          <div class="contact-card">
+            <div class="contact-card-title" data-i18n="contact_card_title">
+              Написать мне
+            </div>
+            <a href="https://t.me/mpstln" target="_blank" class="contact-item">
+              <img
+                src="assets/img/telegram.svg"
+                alt="Telegram"
+                width="20"
+                height="20"
+              />
+              <span>@mpstln</span>
+            </a>
+            <a href="mailto:vans281122@gmail.com" class="contact-item">
+              <img
+                src="assets/img/email.svg"
+                alt="Email"
+                width="20"
+                height="20"
+              />
+              <span>vans281122@gmail.com</span>
+            </a>
+            <button
+              type="button"
+              data-open-contact
+              class="btn"
+              data-i18n="contact_open_btn"
+            >
+              Открыть форму
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- Футер -->
     <footer class="footer">
-        <div class="container footer-inner">
-            <div class="footer-left">
-                <div class="footer-brand">
-                    <span class="logo"><span class="accent">&lt;/&gt;</span> mpstln </span>
-                    <a href="mailto:vans281122@gmail.com" class="footer-email">vans281122@gmail.com</a>
-                </div>
-                <p class="footer-role" data-i18n="footer_role">Backend и PHP-разработчик</p>
-            </div>
-
-            <div class="footer-right">
-                <div class="footer-media-title" data-i18n="footer_media">Соцсети</div>
-                <div class="footer-icons">
-                    <a href="https://github.com/mpstln" target="_blank" title="GitHub">
-                        <img src="assets/img/github.svg" alt="GitHub" width="22" height="22">
-                    </a>
-                    <a href="https://t.me/mpstln" target="_blank" title="Telegram">
-                        <img src="assets/img/telegram.svg" alt="Telegram" width="22" height="22">
-                    </a>
-                    <a href="mailto:vans281122@gmail.com" title="Email">
-                        <img src="assets/img/email.svg" alt="Email" width="22" height="22">
-                    </a>
-                </div>
-            </div>
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <span class="logo"
+              ><span class="accent">&lt;/&gt;</span> mpstln
+            </span>
+            <a href="mailto:vans281122@gmail.com" class="footer-email"
+              >vans281122@gmail.com</a
+            >
+          </div>
+          <p class="footer-role" data-i18n="footer_role">
+            Backend и PHP-разработчик
+          </p>
         </div>
 
-        <div class="container footer-copy">
-            © 2026. Design inspired by <a href="https://www.figma.com/community/file/1164933568884615740/portfolio?q_id=aca5ec02-df7a-4895-8d38-3968e0f598e6" target="_blank" class="accent">Elias</a>
+        <div class="footer-right">
+          <div class="footer-media-title" data-i18n="footer_media">Соцсети</div>
+          <div class="footer-icons">
+            <a href="https://github.com/mpstln" target="_blank" title="GitHub">
+              <img
+                src="assets/img/github.svg"
+                alt="GitHub"
+                width="22"
+                height="22"
+              />
+            </a>
+            <a href="https://t.me/mpstln" target="_blank" title="Telegram">
+              <img
+                src="assets/img/telegram.svg"
+                alt="Telegram"
+                width="22"
+                height="22"
+              />
+            </a>
+            <a href="mailto:vans281122@gmail.com" title="Email">
+              <img
+                src="assets/img/email.svg"
+                alt="Email"
+                width="22"
+                height="22"
+              />
+            </a>
+          </div>
         </div>
+      </div>
+
+      <div class="container footer-copy">
+        © 2026. Design inspired by
+        <a
+          href="https://www.figma.com/community/file/1164933568884615740/portfolio?q_id=aca5ec02-df7a-4895-8d38-3968e0f598e6"
+          target="_blank"
+          class="accent"
+          >Elias</a
+        >
+      </div>
     </footer>
 
     <!-- Модальное окно контактов -->
     <dialog id="contact-modal" class="contact-modal">
-        <div class="modal-header">
-            <h3><span class="accent">#</span> <span data-i18n="modal_title">написать-мне</span></h3>
-            <button type="button" id="close-contact-modal" class="close-btn" aria-label="Закрыть">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
-                    <path d="M5 5L19 19M19 5L5 19" stroke="currentColor" stroke-width="2" />
-                </svg>
-            </button>
+      <div class="modal-header">
+        <h3>
+          <span class="accent">#</span>
+          <span data-i18n="modal_title">написать-мне</span>
+        </h3>
+        <button
+          type="button"
+          id="close-contact-modal"
+          class="close-btn"
+          aria-label="Закрыть"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://w3.org"
+          >
+            <path
+              d="M5 5L19 19M19 5L5 19"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <form id="contact-form" class="contact-form">
+        <input
+          type="hidden"
+          name="access_key"
+          value="81ac7075-4046-4597-bd13-3b856850ba79"
+        />
+        <input type="checkbox" name="botcheck" style="display: none" />
+
+        <div class="form-row">
+          <input
+            type="text"
+            name="name"
+            placeholder="Имя"
+            data-i18n-placeholder="form_name"
+            required
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            data-i18n-placeholder="form_email"
+            required
+          />
         </div>
+        <input
+          type="text"
+          name="subject"
+          placeholder="Тема"
+          data-i18n-placeholder="form_subject"
+          required
+        />
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Сообщение"
+          data-i18n-placeholder="form_message"
+          required
+        ></textarea>
 
-        <form id="contact-form" class="contact-form">
-            <input type="hidden" name="access_key" value="81ac7075-4046-4597-bd13-3b856850ba79">
-            <input type="checkbox" name="botcheck" style="display: none;">
-
-            <div class="form-row">
-                <input type="text" name="name" placeholder="Имя" data-i18n-placeholder="form_name" required>
-                <input type="email" name="email" placeholder="Email" data-i18n-placeholder="form_email" required>
-            </div>
-            <input type="text" name="subject" placeholder="Тема" data-i18n-placeholder="form_subject" required>
-            <textarea name="message" rows="5" placeholder="Сообщение" data-i18n-placeholder="form_message" required></textarea>
-            
-            <div id="form-status" class="form-status"></div>
-            <button type="submit" class="btn" data-i18n="form_send">Отправить</button>
-        </form>
+        <div id="form-status" class="form-status"></div>
+        <button type="submit" class="btn" data-i18n="form_send">
+          Отправить
+        </button>
+      </form>
     </dialog>
 
     <script src="assets/js/app.js"></script>
-</body>
+  </body>
 </html>

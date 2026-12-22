@@ -22,7 +22,6 @@ const translations = {
         skill_langs: 'Языки',
         skill_backend: 'Backend и Bitrix',
         skill_db: 'Базы данных',
-        skill_db_list: 'MySQL &nbsp; MariaDB<br>SQLite &nbsp; PDO<br>Проектирование БД',
         skill_tools: 'Инструменты и ОС',
         skill_sec: 'Безопасность',
         projects_title: 'проекты',
@@ -52,6 +51,9 @@ const translations = {
         form_net_err: 'Ошибка сети. Проверьте подключение.',
         code_name: "'Иван'",
         code_location: "'Беларусь'",
+        skill_db_list: 'MySQL &nbsp; MariaDB<br>SQLite &nbsp; Redis<br>Проектирование БД',
+        projects_title: 'проекты',
+        proj_links_desc: 'Сервис сокращения ссылок с кодированием Base62, кэшированием редиректов в Redis, генерацией SVG QR-кодов и аналитикой переходов.',
     },
     en: {
         page_title: 'Portfolio — PHP Developer',
@@ -76,7 +78,6 @@ const translations = {
         skill_langs: 'Languages',
         skill_backend: 'Backend & Bitrix',
         skill_db: 'Databases',
-        skill_db_list: 'MySQL &nbsp; MariaDB<br>SQLite &nbsp; PDO<br>Database Design',
         skill_tools: 'Tools & OS',
         skill_sec: 'Security',
         projects_title: 'projects',
@@ -106,6 +107,9 @@ const translations = {
         form_net_err: 'Network error. Check your connection.',
         code_name: "'Ivan'",
         code_location: "'Belarus'",
+        skill_db_list: 'MySQL &nbsp; MariaDB<br>SQLite &nbsp; Redis<br>Database Design',
+        projects_title: 'projects',
+        proj_links_desc: 'URL shortener with Base62 encoding, Redis redirect caching, on-the-fly SVG QR codes, and click analytics.',
     }
 };
 
